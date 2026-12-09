@@ -77,12 +77,12 @@
 ### ✦ Fresh builds
 
 <!-- FRESH-BUILDS:START -->
+- [**decision-ledger**](https://github.com/sumankrsh/decision-ledger) · A tamper-evident record of every AI-assisted decision, who reviewed it, and what was done.
 - [**agent-blast-radius**](https://github.com/sumankrsh/agent-blast-radius) · See what each AI agent can really reach, including through other agents, and cut it back to what it uses.
 - [**mcp-lockfile**](https://github.com/sumankrsh/mcp-lockfile) · A lockfile for MCP tools: approved definitions, who approved them, and an alarm when they change.
 - [**ai-incident-desk**](https://github.com/sumankrsh/ai-incident-desk) · An AI incident register with EU AI Act reporting clocks and a tamper-evident log.
 - [**underwriting-intake-agent**](https://github.com/sumankrsh/underwriting-intake-agent) · Submission intake with source lines, authority checks and a named human decision.
 - [**model-card-generator**](https://github.com/sumankrsh/model-card-generator) · Model cards computed from your predictions, with a CI check for missing sections.
-- [**meeting-to-actions**](https://github.com/sumankrsh/meeting-to-actions) · Meeting transcripts to owned, dated actions, with the quote behind each one.
 <!-- FRESH-BUILDS:END -->
 
 ## ✦ Toolbox
