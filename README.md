@@ -77,12 +77,12 @@
 ### ✦ Fresh builds
 
 <!-- FRESH-BUILDS:START -->
+- [**ai-disclosure-check**](https://github.com/sumankrsh/ai-disclosure-check) · Check that your chatbots say they are AI, generated media carries a mark, and AI-written articles are labelled.
 - [**decision-ledger**](https://github.com/sumankrsh/decision-ledger) · A tamper-evident record of every AI-assisted decision, who reviewed it, and what was done.
 - [**agent-blast-radius**](https://github.com/sumankrsh/agent-blast-radius) · See what each AI agent can really reach, including through other agents, and cut it back to what it uses.
 - [**mcp-lockfile**](https://github.com/sumankrsh/mcp-lockfile) · A lockfile for MCP tools: approved definitions, who approved them, and an alarm when they change.
 - [**ai-incident-desk**](https://github.com/sumankrsh/ai-incident-desk) · An AI incident register with EU AI Act reporting clocks and a tamper-evident log.
 - [**underwriting-intake-agent**](https://github.com/sumankrsh/underwriting-intake-agent) · Submission intake with source lines, authority checks and a named human decision.
-- [**model-card-generator**](https://github.com/sumankrsh/model-card-generator) · Model cards computed from your predictions, with a CI check for missing sections.
 <!-- FRESH-BUILDS:END -->
 
 ## ✦ Toolbox
